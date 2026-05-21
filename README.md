@@ -1,24 +1,22 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A versão utilizada do ruby é a 3.2.5. Recomenda-se um gerenciador de versão para instalação do ruby, exemplo rbenv. Após instalado rbenv, é possível adicionar a versão do ruby:
+```rbenv install 3.2.5```
 
-Things you may want to cover:
+### Instalar as dependências
+```
+gem install bundler
+bundle install
+```
 
-* Ruby version
+### Criar e configurar banco de dados:
+```
+bundle exec rake db:create
+bundle exec rake db:migrate
+```
 
-* System dependencies
+### Rodar webserver:
+```bundle exec rails s```
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+### Rodar background jobs:
+```bundle exec sidekiq```

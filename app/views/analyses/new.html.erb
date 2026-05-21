@@ -1,0 +1,19 @@
+<div class="card">
+  <h1>Women's Health File Analysis: Application created for test purposes only!!!!</h1>
+
+  <p>
+    Upload an image or audio file for AI-assisted analysis.
+  </p>
+
+  <%= form_with model: @analysis, local: true do |form| %>
+    <div>
+      <%= form.file_field :file, required: true %>
+    </div>
+
+    <br>
+
+    <div>
+      <%= form.submit "Upload and Analyze", class: "button" %>
+    </div>
+  <% end %>
+</div>

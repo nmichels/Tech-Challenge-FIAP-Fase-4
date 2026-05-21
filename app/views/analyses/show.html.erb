@@ -1,0 +1,27 @@
+<div class="card">
+  <h1>Analysis Status: Application for test purposes only!!!!</h1>
+
+  <p>
+    <strong>Status:</strong>
+    <%= @analysis.status %>
+  </p>
+
+  <% if @analysis.pending? || @analysis.processing? %>
+    <p>
+      Your file is being analyzed. Refresh this page shortly.
+    </p>
+  <% end %>
+
+  <% if @analysis.completed? %>
+    <div class="result">
+      <%= @analysis.result %>
+    </div>
+  <% end %>
+
+  <% if @analysis.failed? %>
+    <div class="result">
+      Analysis failed:
+      <%= @analysis.result %>
+    </div>
+  <% end %>
+</div>
